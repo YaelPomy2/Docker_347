@@ -1,0 +1,13 @@
+services:
+  app-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    ports:
+      - "3000:3000"
+    environment:
+      - DEBUG=true
+    volumes:
+      - ./src:/app/src
+      - /app/node_modules
+    command: sh -c "echo DEBUG=$$DEBUG && npm start"
