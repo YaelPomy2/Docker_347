@@ -3,10 +3,15 @@ services:
     build:
       context: .
       dockerfile: Dockerfile.dev
+    image: isaiedev/noteapp:dev
     ports:
       - "3000:3000"
     environment:
       - DEBUG=true
+      - VERBOSE=true
+      - REACT_APP_DEBUG=true
+      - WATCHPACK_POLLING=true
+      - WDS_SOCKET_PORT=0 
     volumes:
       - ./src:/app/src
       - /app/node_modules
