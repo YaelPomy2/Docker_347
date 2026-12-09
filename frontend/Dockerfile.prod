@@ -1,14 +1,17 @@
 FROM node:22-alpine
 WORKDIR /usr/local/app
 
+RUN npm install -g serve@14
+
 COPY package.json package-lock.json ./
 RUN npm ci
 
 COPY . .
 RUN npm run build
 
-RUN npm install -g serve
+ENV DEBUG=false
+ENV VERBOSE=false
 
 EXPOSE 3001
 
-CMD ["serve", "-s", "build", "-l", "3001"]
+CMD ["sh", "-c", "[ \"$DEBUG\" = true ] && echo \"DEBUG=$DEBUG VERBOSE=$VERBOSE\"; exec serve -s build -l 3001 $([ \"$VERBOSE\" = true ] || echo -L)"]
