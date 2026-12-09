@@ -1,0 +1,3 @@
+DEV  sans identifiants : HTTP 200
+PROD sans identifiants : HTTP 401
+PROD avec identifiants : HTTP 200

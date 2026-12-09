@@ -1,0 +1,42 @@
+app-dev-1  | DEBUG=true
+app-dev-1  | 
+app-dev-1  | > frontend@1.9 start
+app-dev-1  | > react-scripts start
+app-dev-1  | 
+app-dev-1  | Browserslist: caniuse-lite is outdated. Please run:
+app-dev-1  |   npx update-browserslist-db@latest
+app-dev-1  |   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+app-dev-1  | (node:25) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+app-dev-1  | (Use `node --trace-deprecation ...` to show where the warning was created)
+app-dev-1  | (node:25) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+app-dev-1  | Starting the development server...
+app-dev-1  | 
+app-dev-1  | [0;33mOne of your dependencies, babel-preset-react-app, is importing the
+app-dev-1  | "@babel/plugin-proposal-private-property-in-object" package without
+app-dev-1  | declaring it in its dependencies. This is currently working because
+app-dev-1  | "@babel/plugin-proposal-private-property-in-object" is already in your
+app-dev-1  | node_modules folder for unrelated reasons, but it [1mmay break at any time[0;33m.
+app-dev-1  | 
+app-dev-1  | babel-preset-react-app is part of the create-react-app project, [1mwhich
+app-dev-1  | is not maintianed anymore[0;33m. It is thus unlikely that this bug will
+app-dev-1  | ever be fixed. Add "@babel/plugin-proposal-private-property-in-object" to
+app-dev-1  | your devDependencies to work around this error. This will make this message
+app-dev-1  | go away.[0m
+app-dev-1  |   
+app-dev-1  | Compiled with warnings.
+app-dev-1  | 
+app-dev-1  | [eslint] 
+app-dev-1  | src/components/Home.tsx
+app-dev-1  |   Line 39:11:  'dispatch' is assigned a value but never used    @typescript-eslint/no-unused-vars
+app-dev-1  |   Line 46:21:  'setLoading' is assigned a value but never used  @typescript-eslint/no-unused-vars
+app-dev-1  | 
+app-dev-1  | Search for the keywords to learn more about each warning.
+app-dev-1  | To ignore, add // eslint-disable-next-line to the line before.
+app-dev-1  | 
+app-dev-1  | WARNING in [eslint] 
+app-dev-1  | src/components/Home.tsx
+app-dev-1  |   Line 39:11:  'dispatch' is assigned a value but never used    @typescript-eslint/no-unused-vars
+app-dev-1  |   Line 46:21:  'setLoading' is assigned a value but never used  @typescript-eslint/no-unused-vars
+app-dev-1  | 
+app-dev-1  | webpack compiled with 1 warning
+app-dev-1  | No issues found.

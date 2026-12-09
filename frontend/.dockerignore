@@ -1,0 +1,7 @@
+.idea/
+node_modules/
+.gitignore
+compose.dev.yaml
+compose.prod.yaml
+Dockerfile*
+.dockerignore
