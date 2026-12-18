@@ -11,8 +11,8 @@ services:
       - VERBOSE=true
       - REACT_APP_DEBUG=true
       - WATCHPACK_POLLING=true
-      - WDS_SOCKET_PORT=0 
+      - WDS_SOCKET_PORT=0
     volumes:
       - ./src:/app/src
       - /app/node_modules
-    command: sh -c "echo DEBUG=$$DEBUG && npm start"
+    command: sh -c "echo DEBUG=$$DEBUG VERBOSE=$$VERBOSE && echo 'App DEV sur http://localhost:3000 (attendre Compiled)' && npm start"
