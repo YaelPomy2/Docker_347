@@ -1,4 +1,4 @@
 DEV  : lignes contenant DEBUG=true : 1
-DEV  : lignes de compilation       : 2
+DEV  : lignes de compilation       : 3
 PROD : lignes DEBUG=true           : 0
 PROD : lignes de requetes (GET)    : 0

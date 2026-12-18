@@ -7,19 +7,19 @@ proxy-1     | /docker-entrypoint.sh: Sourcing /docker-entrypoint.d/15-local-reso
 proxy-1     | /docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
 proxy-1     | /docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
 proxy-1     | /docker-entrypoint.sh: Configuration complete; ready for start up
-proxy-1     | 2026/12/07 14:04:11 [notice] 1#1: using the "epoll" event method
-proxy-1     | 2026/12/07 14:04:11 [notice] 1#1: nginx/1.27.5
-proxy-1     | 2026/12/07 14:04:11 [notice] 1#1: built by gcc 14.2.0 (Alpine 14.2.0) 
-proxy-1     | 2026/12/07 14:04:11 [notice] 1#1: OS: Linux 7.0.12-linuxkit
-proxy-1     | 2026/12/07 14:04:11 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
-proxy-1     | 2026/12/07 14:04:11 [notice] 1#1: start worker processes
-proxy-1     | 2026/12/07 14:04:11 [notice] 1#1: start worker process 21
-proxy-1     | 2026/12/07 14:04:11 [notice] 1#1: start worker process 22
-proxy-1     | 2026/12/07 14:04:11 [notice] 1#1: start worker process 23
-proxy-1     | 2026/12/07 14:04:11 [notice] 1#1: start worker process 24
-proxy-1     | 2026/12/07 14:04:11 [notice] 1#1: start worker process 25
-proxy-1     | 2026/12/07 14:04:11 [notice] 1#1: start worker process 26
-proxy-1     | 2026/12/07 14:04:11 [notice] 1#1: start worker process 27
-proxy-1     | 2026/12/07 14:04:11 [notice] 1#1: start worker process 28
-proxy-1     | 2026/12/07 14:04:11 [notice] 1#1: start worker process 29
-proxy-1     | 2026/12/07 14:04:11 [notice] 1#1: start worker process 30
+proxy-1     | 2026/12/18 08:54:14 [notice] 1#1: using the "epoll" event method
+proxy-1     | 2026/12/18 08:54:14 [notice] 1#1: nginx/1.27.5
+proxy-1     | 2026/12/18 08:54:14 [notice] 1#1: built by gcc 14.2.0 (Alpine 14.2.0) 
+proxy-1     | 2026/12/18 08:54:14 [notice] 1#1: OS: Linux 7.0.12-linuxkit
+proxy-1     | 2026/12/18 08:54:14 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+proxy-1     | 2026/12/18 08:54:14 [notice] 1#1: start worker processes
+proxy-1     | 2026/12/18 08:54:14 [notice] 1#1: start worker process 21
+proxy-1     | 2026/12/18 08:54:14 [notice] 1#1: start worker process 22
+proxy-1     | 2026/12/18 08:54:14 [notice] 1#1: start worker process 23
+proxy-1     | 2026/12/18 08:54:14 [notice] 1#1: start worker process 24
+proxy-1     | 2026/12/18 08:54:14 [notice] 1#1: start worker process 25
+proxy-1     | 2026/12/18 08:54:14 [notice] 1#1: start worker process 26
+proxy-1     | 2026/12/18 08:54:14 [notice] 1#1: start worker process 27
+proxy-1     | 2026/12/18 08:54:14 [notice] 1#1: start worker process 28
+proxy-1     | 2026/12/18 08:54:14 [notice] 1#1: start worker process 29
+proxy-1     | 2026/12/18 08:54:14 [notice] 1#1: start worker process 30
