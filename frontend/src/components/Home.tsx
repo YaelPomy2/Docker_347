@@ -26,6 +26,10 @@ import MaterialDialog from "./widgets/MaterialDialog";
 import {ALL_CATEGORIES, Categories, Category} from "../util/Categories";
 import {MenuItem} from "@mui/material";
 
+
+// Mode DEV : activé seulement si REACT_APP_DEBUG=true (défini dans compose.dev.yaml)
+const DEBUG = process.env.REACT_APP_DEBUG === "true";
+
 const getAssistantDefaultDescription = () => {
     return (`
         What can this assistant do:<br/><br/>
@@ -37,7 +41,6 @@ const getAssistantDefaultDescription = () => {
 
 function Home() {
     const dispatch = useDispatch();
-
     const [notes, setNotes] : [NoteArray, any] = React.useState([]);
     const [searchQuery, setSearchQuery] : [string, any] = React.useState("");
     const [categoryFilter, setCategoryFilter] : [string, any] = React.useState(ALL_CATEGORIES);
@@ -112,8 +115,7 @@ function Home() {
                     src={"https://assistant.teslasoft.org/embedded?payload=" + prompt} className={"assistant-iframe"} title={"M3 Notes"}/>
             </div> : null}
 
-            <h1 className={"app-title"}>M3 Notes</h1>
-            <div className={"search-container"}>
+            <h1 className={"app-title"}>M3 Notes{DEBUG ? " DEV" : ""}</h1>            <div className={"search-container"}>
                 <MaterialTextInputEditText className={"w60"} variant={"filled"} label={"Search"} value={searchQuery}
                                            onChange={(e) => setSearchQuery(e.target.value)}/>
                 <MaterialTextInputEditText className={"w30"} variant={"filled"}
