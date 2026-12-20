@@ -71,7 +71,7 @@ docker compose -f compose.prod.yaml up -d --build
 
 En production, "app-prod" utilise l'image "kme1800/noteapp:prod", construite depuis "Dockerfile.prod". Elle contient le build React, servi par "serve" sur le port interne 3001.
 
-Le service "proxy" utilise l'image officielle "nginx:1.27-alpine". Il demande un mot de passe avant de transmettre les requetes à "app-prod". Il est accessible sur le port 8080.
+Le service "proxy" utilise l'image officielle "nginx:1.27-alpine" et demande un mot de passe avant de transmettre les requetes à "app-prod". Le proxy est accessible sur le port 8080.
 
 La config nginx ("nginx/default.conf", "nginx/htpasswd") est montée en lecture seule.
 
