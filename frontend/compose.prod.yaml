@@ -5,7 +5,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile.prod
-    image: tmax420/noteapp:prod
+    image: kme1800/noteapp:prod
     environment:
       - DEBUG=false
       - VERBOSE=false

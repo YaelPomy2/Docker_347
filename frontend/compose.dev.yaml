@@ -3,7 +3,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile.dev
-    image: isaiedev/noteapp:dev
+    image: kme1800/noteapp:dev
     ports:
       - "3000:3000"
     environment:
